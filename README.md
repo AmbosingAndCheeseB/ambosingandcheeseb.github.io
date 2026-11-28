@@ -10,7 +10,7 @@
 | `assets/js/main.js` | 달력·D-day, 약도·길안내, 갤러리·크게 보기, 팝업, 참석 응답, 아래 도우미 바(글씨 크게), 꽃잎, 복사·공유 |
 | `assets/css/style.css` | 디자인 |
 | `assets/fonts/RIDIBatang-sub.woff2` | 리디바탕에서 자주 쓰는 한글 2,350자만 담은 폰트 (126KB, 원본 707KB) |
-| `assets/img/map.jpg` | 바울센터 약도 (OpenStreetMap, 정중앙이 예식장) |
+| `assets/img/map.svg` | 바울센터 약도 — OpenStreetMap 데이터로 직접 그린 벡터 지도 (어떤 화면에서도 선명, 정중앙이 예식장) |
 | `images/og.jpg` | 카카오톡 공유 썸네일 (지금은 글자로 만든 임시 카드) |
 | `rsvp/apps-script.gs` | 참석 응답을 구글 시트에 저장하는 스크립트 |
 
